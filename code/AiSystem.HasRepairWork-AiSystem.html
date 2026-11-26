@@ -8,11 +8,11 @@
 <meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - AiSystem">
 <meta property="og:image" content="../logo.png">
 <link rel="icon" href="../logo.png">
-<link rel="stylesheet" href="../wiki.css?v=20261126153115">
+<link rel="stylesheet" href="../wiki.css?v=20261126153239">
 <script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
 <script>
 (function () {
-  var build = "20261126153115";
+  var build = "20261126153239";
   var depth = +document.documentElement.getAttribute("data-depth") || 0;
   var pre = "";
   for (var i = 0; i < depth; i++) pre += "../";
@@ -51,6 +51,6 @@
   <p class="path">src/DustConvoy.Sim/Systems/AiSystem.HasRepairWork.cs</p><h2><span class="en">Constants</span><span class="ru">Константы</span></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>ExitMaxSpeed</code></td><td>3f</td><td>Riders only climb out once their truck is this slow.</td></tr><tr><td><code>MemorySeconds</code></td><td>5f</td><td>How long a shooter keeps firing at where a target vanished behind cover.</td></tr><tr><td><code>MemoryErrorPerSecond</code></td><td>0.09f</td><td>Aim error (radians) added per second since the target was last seen.</td></tr><tr><td><code>SidestepDistance</code></td><td>1.5f</td><td>How far an NPC steps aside to get a friend out of its line of fire.</td></tr><tr><td><code>RunAndGunSkill</code></td><td>1.1f</td><td>Shooting skill (guns, beams or blasts, by the gun in hand) at or over this fires while walking.</td></tr><tr><td><code>RunAndGunError</code></td><td>0.16f</td><td>Extra aim error, radians, a shooter right at the gate gets while moving. It falls to a quarter by skill 2.</td></tr><tr><td><code>NoticeRate</code></td><td>0.5f</td><td>Notice meter per second: two seconds in view turns a calm or searching pawn into a fighter.</td></tr><tr><td><code>TurnAlert</code></td><td>0.5f</td><td>They only turn toward the target once the meter is at least half full (about one second).</td></tr><tr><td><code>SuspectTurn</code></td><td>6f</td><td>Radians per second a suspicious pawn turns to face what it saw.</td></tr><tr><td><code>ViewConeDegrees</code></td><td>80f</td><td>Field of view, degrees across. Perception and the crouch view both use it.</td></tr><tr><td><code>ViewConeCos</code></td><td>ViewCone</td><td>Cosine of half the angle a pawn sees in front of it (InFront).</td></tr><tr><td><code>StealthViewConeCos</code></td><td>0.93969262f</td><td>Cosine of half a 40° cone (20° either side): a crouched target is only seen more tightly in front.</td></tr><tr><td><code>StealthRangeMul</code></td><td>0.55f</td><td>Crouching cuts sight range to a little over half, then stealth skill shortens it further.</td></tr><tr><td><code>BeastSightMul</code></td><td>0.55f</td><td>Animals see a shorter distance than a person.</td></tr><tr><td><code>BeastNoticeMul</code></td><td>0.5f</td><td>Animals fill the notice meter more slowly.</td></tr><tr><td><code>DistanceNoticeCut</code></td><td>0.65f</td><td>At maximum sight range the meter climbs this fraction slower (0 at point-blank). The falloff is squared, so a target a few metres away still fills in about two seconds; only the far edge is slow.</td></tr><tr><td><code>BushNoticeMul</code></td><td>0.4f</td><td>Standing in a bush cuts how fast someone is noticed.</td></tr><tr><td><code>ThreatReach</code></td><td>48f</td><td>How close a search or a follow has to be before the crosshair mark notices it.</td></tr></table>
   <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Developer data</span><span class="ru">Данные разработчика</span></label></footer>
 </main>
-<script src="../search.js?v=20261126153115"></script>
+<script src="../search.js?v=20261126153239"></script>
 </body>
 </html>
