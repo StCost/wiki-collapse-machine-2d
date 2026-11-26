@@ -169,3 +169,49 @@ h3.group { margin: 14px 18px 0; font-size: 12px; }
   .rail .brand { padding-left: 28px; padding-right: 28px; }
   .rail .brand img { width: 100%; max-width: 280px; margin: 0 auto; }
 }
+/* Factions graph & relation matrix */
+.fac-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 18px 10px; }
+.fac-legend { display: flex; flex-wrap: wrap; gap: 12px; margin-left: auto; font: 700 12px var(--mono); color: var(--bone); }
+.fac-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.fac-dot { width: 14px; height: 3px; display: inline-block; }
+.fac-dot.fr { background: #5bbf4a; }
+.fac-dot.nu { background: #ff8000; }
+.fac-dot.ho { background: #e2483d; }
+.fac-dot.as { background: linear-gradient(90deg, #5bbf4a 50%, #ff8000 50%); height: 4px; }
+.fac-info { margin: 0 18px 10px; padding: 8px 12px; border: 1px solid var(--line); background: rgba(0,0,0,0.34); font-size: 14px; color: var(--bone); min-height: 2.3em; }
+.fac-stage { position: relative; margin: 0 18px 16px; width: calc(100% - 36px); aspect-ratio: 940 / 690; background: radial-gradient(circle at 50% 50%, rgba(255,128,0,0.06), rgba(0,0,0,0.55) 72%); border: 1px solid var(--line); overflow: hidden; }
+.fac-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.fac-edge { fill: none; transition: opacity 0.15s; }
+.fac-edge-lbl { font: 700 10px var(--mono); paint-order: stroke; stroke: #120e0b; stroke-width: 4px; stroke-linejoin: round; }
+.fac-node { position: absolute; transform: translate(-50%, -50%); z-index: 2; }
+.fac-core { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; background: #14100c; border: 2px solid var(--line); color: var(--bone); font: 700 12px var(--mono); letter-spacing: 0.7px; text-transform: uppercase; white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,0.65); cursor: pointer; }
+.fac-core:hover, .fac-node.is-on .fac-core { border-color: var(--brand); color: var(--brand); background: #1f1710; }
+.fac-core img { width: 20px; height: 20px; object-fit: contain; image-rendering: pixelated; }
+.fac-mems { position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; }
+.fac-mem { position: absolute; transform: translate(-50%, -50%); pointer-events: auto; display: grid; place-items: center; overflow: hidden; width: 34px; height: 34px; background: #0a0806; border: 1px solid rgba(255,128,0,0.45); box-shadow: 0 2px 8px rgba(0,0,0,0.7); text-decoration: none; }
+.fac-mem.small { width: 26px; height: 26px; }
+.fac-mem img { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+.fac-mem.is-sprite img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
+.fac-mem:hover { border-color: var(--brand); transform: translate(-50%, -50%) scale(1.18); z-index: 8; }
+.fac-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; margin: 0 18px 18px; }
+.fac-card { border: 1px solid rgba(255,128,0,0.35); background: rgba(0,0,0,0.28); padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+.fac-card h3 { margin: 0; display: flex; align-items: center; gap: 8px; font: 700 15px var(--mono); letter-spacing: 0.8px; text-transform: uppercase; color: var(--brand); }
+.fac-card h3 img { width: 24px; height: 24px; object-fit: contain; }
+.fac-card p { margin: 0; font-size: 13.5px; color: var(--bone); line-height: 1.4; }
+.fac-roster { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.fac-chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 7px 3px 3px; border: 1px solid rgba(255,128,0,0.35); background: rgba(0,0,0,0.4); color: var(--bone); text-decoration: none; font-size: 12.5px; }
+.fac-chip:hover { border-color: var(--brand); color: var(--brand); }
+.fac-chip .fac-cbox { display: grid; place-items: center; width: 28px; height: 28px; overflow: hidden; background: #070605; flex: none; }
+.fac-chip img { width: 28px; height: 28px; object-fit: cover; image-rendering: pixelated; background: #070605; }
+.fac-chip.is-sprite img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; background: none; }
+.fac-chip small { color: var(--sand); font: 11px var(--mono); }
+.fac-mwrap { margin: 0 18px 18px; overflow-x: auto; }
+table.fac-mat { width: max-content; min-width: 100%; margin: 0; }
+table.fac-mat th, table.fac-mat td { text-align: center; font-size: 12.5px; padding: 5px 7px; white-space: nowrap; }
+table.fac-mat th:first-child, table.fac-mat td:first-child { text-align: left; font: 700 12.5px var(--mono); text-transform: uppercase; position: sticky; left: 0; background: #1c1814; }
+table.fac-mat td.st-fr { color: #7ee36f; background: rgba(91,191,74,0.14); font-weight: 700; }
+table.fac-mat td.st-nu { color: #ff9a2e; background: rgba(255,128,0,0.12); }
+table.fac-mat td.st-ho { color: #ff7a6e; background: rgba(226,72,61,0.15); font-weight: 700; }
+table.fac-mat td.st-asym { outline: 1px dashed #ff8000; outline-offset: -2px; }
+  .rail .brand img { width: 100%; max-width: 280px; margin: 0 auto; }
+}
