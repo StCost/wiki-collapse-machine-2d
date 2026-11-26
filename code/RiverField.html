@@ -8,11 +8,11 @@
 <meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - RiverField">
 <meta property="og:image" content="../logo.png">
 <link rel="icon" href="../logo.png">
-<link rel="stylesheet" href="../wiki.css?v=20261126150224">
+<link rel="stylesheet" href="../wiki.css?v=20261126153115">
 <script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
 <script>
 (function () {
-  var build = "20261126150224";
+  var build = "20261126153115";
   var depth = +document.documentElement.getAttribute("data-depth") || 0;
   var pre = "";
   for (var i = 0; i < depth; i++) pre += "../";
@@ -51,6 +51,6 @@
   <p class="path">src/DustConvoy.Sim/World/RiverField.cs</p><h2><span class="en">Constants</span><span class="ru">Константы</span></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>SourceArea</code></td><td>40</td><td>Grid cells of land behind a cell before water there is a river (each about 4 km²).</td></tr><tr><td><code>NarrowHalf</code></td><td>3f</td><td>Half the width of a river at its source, metres.</td></tr><tr><td><code>WideHalf</code></td><td>60f</td><td>Half the width of the widest river, at the mouth of the greatest one, metres.</td></tr><tr><td><code>MouthArea</code></td><td>30000</td><td>Land behind a reach at which a river has its full width (cells). The width grows with the log of the land gathered, so a river widens all the way from its source to the sea: a brook, a stream, a river, a great river.</td></tr><tr><td><code>ShallowDepth</code></td><td>0.35f</td><td>Water in the middle of a river, metres: a small one barely covers the stones, the widest one is still a ford.</td></tr><tr><td><code>DeepDepth</code></td><td>PlanetGen.ShallowM * 0.85f</td><td>Water in the middle of a river, metres: a small one barely covers the stones, the widest one is still a ford.</td></tr><tr><td><code>BankM</code></td><td>6f</td><td>How far past the water the canyon rock is opened along a river, metres: its banks.</td></tr><tr><td><code>MeanderM</code></td><td>260f</td><td>Meanders: how far the course swings from its line, metres, and how long one swing is.</td></tr><tr><td><code>MeanderScale</code></td><td>1400f</td><td>Meanders: how far the course swings from its line, metres, and how long one swing is.</td></tr><tr><td><code>RouteWobble</code></td><td>900f</td><td>The routing noise: how far (relief units of 1/65535) and how wide (metres) its swells are.</td></tr><tr><td><code>RouteScale</code></td><td>16000</td><td></td></tr><tr><td><code>WidthSwing</code></td><td>0.45f</td><td>How the width swells and narrows along a course: the share either way, and the length of one swell.</td></tr><tr><td><code>WidthScale</code></td><td>700</td><td></td></tr><tr><td><code>Steps</code></td><td>8</td><td>Points each cell-to-cell stretch of a course is drawn with.</td></tr></table>
   <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Developer data</span><span class="ru">Данные разработчика</span></label></footer>
 </main>
-<script src="../search.js?v=20261126150224"></script>
+<script src="../search.js?v=20261126153115"></script>
 </body>
 </html>
