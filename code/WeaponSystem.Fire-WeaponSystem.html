@@ -8,11 +8,11 @@
 <meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - WeaponSystem">
 <meta property="og:image" content="../logo.png">
 <link rel="icon" href="../logo.png">
-<link rel="stylesheet" href="../wiki.css?v=20261203044407">
+<link rel="stylesheet" href="../wiki.css?v=20261203110104">
 <script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
 <script>
 (function () {
-  var build = "20261203044407";
+  var build = "20261203110104";
   var depth = +document.documentElement.getAttribute("data-depth") || 0;
   var pre = "";
   for (var i = 0; i < depth; i++) pre += "../";
@@ -51,6 +51,6 @@
   <p class="path">src/DustConvoy.Sim/Systems/WeaponSystem.Fire.cs</p><h2 id="constants"><span class="en">Constants</span><span class="ru">Константы</span><a class="hlink" href="#constants" aria-label="Link to this section" data-done-en="Link copied" data-done-ru="Ссылка скопирована">#</a></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>BeamSoundInterval</code></td><td>0.22f</td><td></td></tr><tr><td><code>ArcTracer</code></td><td>7</td><td>Blue lightning. A held arc and each jump to the next body use this.</td></tr><tr><td><code>MaxPierceSegments</code></td><td>4</td><td>Most things one shot can go through before it is spent, whatever its pierce.</td></tr><tr><td><code>PierceDamageShare</code></td><td>0.5f</td><td>Damage left after punching through something.</td></tr><tr><td><code>LocationWallCost</code></td><td>2</td><td>Pierce a building wall or shut door costs.</td></tr><tr><td><code>LocationModuleRadius</code></td><td>0.6f</td><td>Hit radius of a module installed in a location.</td></tr><tr><td><code>SkyFloor</code></td><td>9000</td><td>The level a shot fired from a hull in the air flies on. Nothing on the ground is on it, so the shot passes over rock, walls, roofs and heads, and comes down where it was aimed (Landing).</td></tr><tr><td><code>PlungeScatter</code></td><td>0.035f</td><td>How wide a shot from the air scatters where it comes down, as a share of how far it flew.</td></tr><tr><td><code>PlungeReach</code></td><td>2f</td><td>A shot from the air can be aimed this many times the weapon&#x27;s reach along the ground, weaker the further.</td></tr><tr><td><code>PlungeFloor</code></td><td>0.15f</td><td>The least of its damage a shot from the air keeps, however far past its reach it flew.</td></tr><tr><td><code>BeamHoldSeconds</code></td><td>0.12f</td><td>How long a beam stays drawn after the last damage tick. Longer than the fire interval, so a held attack never blinks off.</td></tr><tr><td><code>RicochetChance</code></td><td>0.60f</td><td>Chance a non-penetrating hit bounces instead of stopping, before affixes.</td></tr><tr><td><code>RicochetAffixBonus</code></td><td>0.25f</td><td>Added to RicochetChance, scaled by the ricochet family&#x27;s quality, when the shooter carries it.</td></tr></table>
   <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Developer data</span><span class="ru">Данные разработчика</span></label></footer>
 </main>
-<script src="../search.js?v=20261203044407"></script>
+<script src="../search.js?v=20261203110104"></script>
 </body>
 </html>

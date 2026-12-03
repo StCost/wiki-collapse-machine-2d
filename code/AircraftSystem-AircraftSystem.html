@@ -8,11 +8,11 @@
 <meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - AircraftSystem">
 <meta property="og:image" content="../logo.png">
 <link rel="icon" href="../logo.png">
-<link rel="stylesheet" href="../wiki.css?v=20261203044407">
+<link rel="stylesheet" href="../wiki.css?v=20261203110104">
 <script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
 <script>
 (function () {
-  var build = "20261203044407";
+  var build = "20261203110104";
   var depth = +document.documentElement.getAttribute("data-depth") || 0;
   var pre = "";
   for (var i = 0; i < depth; i++) pre += "../";
@@ -51,6 +51,6 @@
   <p class="path">src/DustConvoy.Sim/Systems/AircraftSystem.cs</p><h2 id="constants"><span class="en">Constants</span><span class="ru">Константы</span><a class="hlink" href="#constants" aria-label="Link to this section" data-done-en="Link copied" data-done-ru="Ссылка скопирована">#</a></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>Airborne</code></td><td>0.5f</td><td>Above this the hull is off the ground: its doors are shut and nothing standing on the ground meets it.</td></tr><tr><td><code>Hover</code></td><td>6f</td><td>Low enough to be on final approach: below this it is coming in to land.</td></tr><tr><td><code>ThrottleRate</code></td><td>0.6f</td><td>How fast holding forward or back moves the throttle, per second.</td></tr><tr><td><code>StrafeShare</code></td><td>0.35f</td><td>Share of top speed it can slide sideways at.</td></tr><tr><td><code>ReverseShare</code></td><td>0.25f</td><td>Share of top speed it can back up at.</td></tr><tr><td><code>SameLevel</code></td><td>14f</td><td>Two aircraft closer in height than this can collide.</td></tr><tr><td><code>OutOfShot</code></td><td>45f</td><td>Above this a shot from the ground does not reach.</td></tr><tr><td><code>EyeHeight</code></td><td>90f</td><td>How far above its subject the eye sits when everything is on the ground, metres. Height is felt as distance: something this far below the eye is drawn full size, twice as far half size.</td></tr><tr><td><code>OrbitReturn</code></td><td>0.8f</td><td>The share of its ceiling a ship is at when it comes down out of orbit.</td></tr><tr><td><code>ThinAir</code></td><td>400f</td><td>Below this a ship that leaves the planet climbs at its plain rate; above it the climb grows with height.</td></tr><tr><td><code>OrbitBandSeconds</code></td><td>12f</td><td>Seconds the climb from where orbit begins to the ceiling takes.</td></tr><tr><td><code>CloseOrbitView</code></td><td>12f</td><td>The planet from where orbit begins, as a map ratio (1 is the globe filling the short side): its face fills the view.</td></tr><tr><td><code>HighOrbitView</code></td><td>1.4f</td><td>The planet from the ceiling: the whole globe with sky round it.</td></tr><tr><td><code>WildEvery</code></td><td>450</td><td>Ticks between looks at whether an airship should come by.</td></tr><tr><td><code>MaxWild</code></td><td>2</td><td>How many crewed airships that are nobody&#x27;s fly near the players at once.</td></tr><tr><td><code>WildDef</code></td><td><a href="../entry/truck_zeppelin.html"><span class="en">Zeppelin</span><span class="ru">Дирижабль</span></a></td><td>The hull they fly.</td></tr></table>
   <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Developer data</span><span class="ru">Данные разработчика</span></label></footer>
 </main>
-<script src="../search.js?v=20261203044407"></script>
+<script src="../search.js?v=20261203110104"></script>
 </body>
 </html>

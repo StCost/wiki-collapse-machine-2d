@@ -166,6 +166,8 @@ table.qtable th.base, table.qtable td.base { background: rgba(255,128,0,0.1); }
 .index a, .cat { display: flex; flex-direction: column; gap: 4px; min-height: 100%; padding: 8px; border: 1px solid rgba(255,128,0,0.35); background: rgba(0,0,0,0.28); color: var(--brand); text-decoration: none; }
 .index img, .cat img, .ph { display: block; width: 100%; height: 96px; object-fit: contain; image-rendering: pixelated; background: rgba(0,0,0,0.35); }
 .index .meta, .cat small { color: var(--brand); font-size: 14px; }
+.story li { display: flex; flex-direction: column; gap: 4px; }
+.story .step { color: var(--brand); font-size: 14px; text-transform: uppercase; }
 .group { margin: 8px 18px 0; color: var(--brand); font: 700 13px var(--mono); letter-spacing: 1.4px; text-transform: uppercase; }
 h2.family { margin: 22px 18px 6px; font-size: 15px; }
 h3.group { margin: 14px 18px 0; font-size: 12px; }
