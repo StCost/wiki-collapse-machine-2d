@@ -224,5 +224,36 @@ table.fac-mat td.st-fr { color: #7ee36f; background: rgba(91,191,74,0.14); font-
 table.fac-mat td.st-nu { color: #ff9a2e; background: rgba(255,128,0,0.12); }
 table.fac-mat td.st-ho { color: #ff7a6e; background: rgba(226,72,61,0.15); font-weight: 700; }
 table.fac-mat td.st-asym { outline: 1px dashed #ff8000; outline-offset: -2px; }
-  .rail .brand img { width: 100%; max-width: 280px; margin: 0 auto; }
-}
+
+.flow { margin: 0 0 16px; }
+.flowscroll { overflow-x: auto; contain: inline-size; padding-bottom: 4px; }
+.flow svg { display: block; max-width: none; height: auto; }
+.flow figcaption { margin-top: 6px; font-size: 13px; color: var(--brand); opacity: 0.8; }
+.flines path { fill: none; stroke: var(--brand); stroke-width: 1.4; opacity: 0.7; }
+#arr path { fill: var(--brand); }
+.fbox rect { fill: #120e0b; stroke: var(--brand); stroke-width: 1; }
+.fbox.start rect { stroke-width: 2.6; }
+.fbox text { fill: var(--brand); font: 12px var(--mono); }
+.fbox:hover rect, .fbox:focus rect { fill: rgba(255,128,0,0.22); }
+.dnode { margin: 0 0 12px; padding: 0 12px 2px; border: 1px solid var(--line); background: rgba(0,0,0,0.22); }
+.dnode > summary { margin: 0 -12px; padding: 8px 12px; font: 700 14px var(--mono); letter-spacing: 0.6px; color: var(--brand); }
+.dnode:target, .dnode.flash { outline: 2px solid var(--brand); background: rgba(255,128,0,0.10); }
+.dnode.flash { animation: dflash 1.2s ease-out; }
+@keyframes dflash { from { background: rgba(255,128,0,0.35); } to { background: rgba(255,128,0,0.10); } }
+@media (prefers-reduced-motion: reduce) { .dnode.flash { animation: none; } }
+.dtag { margin-left: 6px; padding: 1px 6px; border: 1px solid var(--brand); font: 11px var(--mono); text-transform: uppercase; }
+.dnode .from { margin: 0 0 8px; font-size: 14px; }
+.dnode .from b, .opts .cond b { margin-right: 4px; font: 700 11px var(--mono); letter-spacing: 1px; text-transform: uppercase; }
+.dnode blockquote.npc { margin-bottom: 10px; }
+.alts { margin-top: 6px; font-size: 14px; }
+.alts p { margin: 4px 0 0; }
+.opts { margin: 0 0 12px; padding-left: 1.6em; }
+.opts li { margin: 0 0 10px; }
+.opts p { margin: 0; }
+.opts .say { font-weight: 600; }
+.opts .say::before { content: "“"; } .opts .say::after { content: "”"; }
+.opts .reply { margin-top: 2px; font-style: italic; }
+.opts .cond, .opts .lead-to { margin-top: 2px; font-size: 14px; }
+.opts .fx { opacity: 0.8; }
+.offers { padding-left: 1.4em; }
+.offers li { margin: 4px 0; }

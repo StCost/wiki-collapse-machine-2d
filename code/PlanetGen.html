@@ -8,11 +8,11 @@
 <meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - PlanetGen">
 <meta property="og:image" content="../logo.png">
 <link rel="icon" href="../logo.png">
-<link rel="stylesheet" href="../wiki.css?v=20261203110104">
+<link rel="stylesheet" href="../wiki.css?v=20261204171213">
 <script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
 <script>
 (function () {
-  var build = "20261203110104";
+  var build = "20261204171213";
   var depth = +document.documentElement.getAttribute("data-depth") || 0;
   var pre = "";
   for (var i = 0; i < depth; i++) pre += "../";
@@ -51,6 +51,6 @@
   <p class="path">src/DustConvoy.Sim/World/PlanetGen.cs</p><h2 id="constants"><span class="en">Constants</span><span class="ru">Константы</span><a class="hlink" href="#constants" aria-label="Link to this section" data-done-en="Link copied" data-done-ru="Ссылка скопирована">#</a></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>Legacy</code></td><td>1</td><td></td></tr><tr><td><code>LegacySalt</code></td><td>&quot;Selene&quot;</td><td>The salt of the version-1 ground, whatever body it stands for. It only seeds the biome roll; changing it would reroll every plain test and demo world.</td></tr><tr><td><code>Climate</code></td><td>2</td><td></td></tr><tr><td><code>Settled</code></td><td>3</td><td>Version 3: the climate world plus settlements (TownField): levelled sites, streets, a building on every lot.</td></tr><tr><td><code>Railed</code></td><td>4</td><td>Version 4: the settled world plus its railway (RailField): loops round settlements, lines between them.</td></tr><tr><td><code>Rivered</code></td><td>5</td><td>Version 5: the railed world plus its rivers (RiverField), running down the relief to the sea.</td></tr><tr><td><code>PolarSeas</code></td><td>6</td><td>Version 6: the rivered world with its poles drowned (PlanetClimate.PolarSink): from where the heat and cold storms start the sea creeps in, and past their worst line it is ocean with few islands.</td></tr><tr><td><code>Latest</code></td><td>PolarSeas</td><td>What a brand-new world gets.</td></tr><tr><td><code>Patch</code></td><td>Biomes.PatchMetres</td><td></td></tr><tr><td><code>GridW</code></td><td>1024</td><td>The relief grid: one sample per texel of ClimateMap, 16-bit, so the globe reads the same numbers.</td></tr><tr><td><code>GridH</code></td><td>512</td><td>The relief grid: one sample per texel of ClimateMap, 16-bit, so the globe reads the same numbers.</td></tr><tr><td><code>SeaMetresPerUnit</code></td><td>4000f</td><td>Metres of water per unit of relief below sea level. Steep enough that a coast is about a hundred metres of drivable shallows (even on a flat coast), some hundreds of metres of swimming water, then the abyss.</td></tr><tr><td><code>ShallowM</code></td><td>1.2f</td><td>Water a truck still drives through (slowly). Deeper stops it like a wall; people can still swim.</td></tr><tr><td><code>AbyssM</code></td><td>12f</td><td>Open sea past this depth is the abyss: nothing goes there, it counts as rock.</td></tr><tr><td><code>FloodM</code></td><td>0.6f</td><td>Depth over which canyon walls sink under the sea, so the coast is a beach and not a cliff of water.</td></tr><tr><td><code>PeakWall</code></td><td>30000f</td><td>Metres of rock per unit of relief above the peak level: the edge of a range is a wall like any canyon face.</td></tr></table>
   <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Developer data</span><span class="ru">Данные разработчика</span></label></footer>
 </main>
-<script src="../search.js?v=20261203110104"></script>
+<script src="../search.js?v=20261204171213"></script>
 </body>
 </html>

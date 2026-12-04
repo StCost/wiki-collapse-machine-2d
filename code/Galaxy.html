@@ -8,11 +8,11 @@
 <meta property="og:title" content="COLLAPSE MACHINE 2D Wiki - Galaxy">
 <meta property="og:image" content="../logo.png">
 <link rel="icon" href="../logo.png">
-<link rel="stylesheet" href="../wiki.css?v=20261203110104">
+<link rel="stylesheet" href="../wiki.css?v=20261204171213">
 <script>try{if(localStorage.getItem("wiki-dev")==="1")document.documentElement.dataset.dev="1"}catch(e){}</script>
 <script>
 (function () {
-  var build = "20261203110104";
+  var build = "20261204171213";
   var depth = +document.documentElement.getAttribute("data-depth") || 0;
   var pre = "";
   for (var i = 0; i < depth; i++) pre += "../";
@@ -51,6 +51,6 @@
   <p class="path">src/DustConvoy.Sim/World/Galaxy.cs</p><h2 id="constants"><span class="en">Constants</span><span class="ru">Константы</span><a class="hlink" href="#constants" aria-label="Link to this section" data-done-en="Link copied" data-done-ru="Ссылка скопирована">#</a></h2><table><tr><th><span class="en">Name</span><span class="ru">Имя</span></th><th><span class="en">Value</span><span class="ru">Значение</span></th><th><span class="en">Note</span><span class="ru">Заметка</span></th></tr><tr><td><code>SectorSize</code></td><td>10f</td><td>Edge of a sector, in light years. Positions on the map are in these units.</td></tr><tr><td><code>MaxPerSector</code></td><td>4</td><td>Most systems one sector can hold.</td></tr><tr><td><code>Thickness</code></td><td>2.5f</td><td>Sectors above or below the plane at which stars are about a third as common.</td></tr><tr><td><code>PlaneFill</code></td><td>0.55f</td><td>The chance of each of the MaxPerSector slots holding a star, on the plane.</td></tr><tr><td><code>PlaneY</code></td><td>SectorSize * 0.5f</td><td>Height of the galactic plane, in light years: the middle of sector row y = 0, where stars are thickest.</td></tr><tr><td><code>JumpRange</code></td><td>25f</td><td>How far one jump reaches, in light years: the map&#x27;s range ring and Systems.JumpDrive&#x27;s cap.</td></tr><tr><td><code>MaxSector</code></td><td>100_000</td><td>Sectors run from -MaxSector to +MaxSector on each axis: a million light years, more than anyone flies, and small enough that a star&#x27;s place in single floats still lands inside its own sector.</td></tr><tr><td><code>MaxNearRadius</code></td><td>6f * SectorSize</td><td>Widest Near search, in light years: at most 13³ sectors, about 4,800 systems.</td></tr></table>
   <footer class="foot"><p><span class="en">© Dreaming Saints</span><span class="ru">© Dreaming Saints</span></p><label><input type="checkbox" id="dev"> <span class="en">Developer data</span><span class="ru">Данные разработчика</span></label></footer>
 </main>
-<script src="../search.js?v=20261203110104"></script>
+<script src="../search.js?v=20261204171213"></script>
 </body>
 </html>
