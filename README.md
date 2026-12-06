@@ -1,5 +1,5 @@
-# COLLAPSE MACHINE 2D Wiki
+# COLLAPSE MACHINE 2D Wiki (moved)
 
-Generated from the game. Do not edit these pages by hand.
+The wiki now lives at https://cm2d.dreamingsaints.com/wiki/ (repo `StCost/collapse-machine-2d-site`, folder `wiki/`).
 
-The game repo's `wiki-gen/generate.py` reads `content/` and the public constants and enums in `src/DustConvoy.Sim`, then writes this folder. Pushing `main` publishes GitHub Pages.
+This repo only keeps wiki.dreamingsaints.com working: every old page is a redirect stub to the same page on the new address, and `404.html` sends any other old path there too. Keep it published.
